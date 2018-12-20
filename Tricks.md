@@ -5,7 +5,7 @@
 
 3. Whitening
 
-4. Imbalance strategy: the balance of the geometry space
+4. Imbalance strategy: the balance of the geometry space [Towards Understanding the Geometry of Knowledge Graph Embeddings](https://adi-sharma.github.io/files/acl18_kg_geometry_paper.pdf)
 
 5. Learn linear mapping matrix to subspace
 
