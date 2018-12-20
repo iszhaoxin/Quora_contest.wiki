@@ -5,4 +5,6 @@
 
 3. Whitening
 
-4. Imbalance strategy : the balance of the geometry space
+4. Imbalance strategy: the balance of the geometry space
+
+5. Learn linear mapping matrix to subspace
