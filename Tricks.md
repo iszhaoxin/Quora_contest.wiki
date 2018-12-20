@@ -1,0 +1,8 @@
+
+1. 文内の単語距離を考える必要ある
+
+2. Syntax Semantic Sub-word POS Dependency
+
+3. Whitening
+
+4. Imbalance strategy : the balance of the geometry space
