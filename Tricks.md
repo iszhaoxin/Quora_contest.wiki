@@ -4,7 +4,6 @@
 
 2. Syntax Semantic Sub-word POS Dependency
 
-3. Imbalance strategy: the balance of the geometry space [Towards Understanding the Geometry of Knowledge Graph Embeddings](https://adi-sharma.github.io/files/acl18_kg_geometry_paper.pdf)
 
 4. Learn linear mapping matrix to subspace
 
@@ -12,6 +11,10 @@
 
 ### Data augmentation in NLP
 
-1. (Data Noising as Smoothing in Neural Network Language Models)[https://arxiv.org/abs/1703.02573]
+1. [Data Noising as Smoothing in Neural Network Language Models](https://arxiv.org/abs/1703.02573)
 
-2. (PCA Whitening)[http://ufldl.stanford.edu/tutorial/unsupervised/PCAWhitening]
+2. [PCA Whitening](http://ufldl.stanford.edu/tutorial/unsupervised/PCAWhitening)
+
+### Imbalance strategy
+
+1. Balance the geometry space: [Towards Understanding the Geometry of Knowledge Graph Embeddings](https://adi-sharma.github.io/files/acl18_kg_geometry_paper.pdf)
