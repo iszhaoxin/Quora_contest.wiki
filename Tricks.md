@@ -30,3 +30,13 @@
 1. Early stopping
 
 2. Learning rate decay
+
+3. [Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1703.02573)
+- Fine-tuning tricks for LM domain-specific language model
+  - Discriminative fine-tuning
+  - Slanted triangular learning rates
+- Fine-tuning tricks for text classification task
+  - Concat pooling : concat different hidden layer ouput to one
+  - Gradual unfreezing : freeze the updating of parameters gradually by layers with time
+  - BPTT for text classification : for large document classification
+  - Bi-LSTM
