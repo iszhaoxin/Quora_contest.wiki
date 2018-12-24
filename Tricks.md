@@ -1,8 +1,8 @@
 ### Heuristic information
 
 1. 文内の単語距離を考える必要ある
- -- n-gramで単語の距離を考える
- -- 構造的に繋がりがある単語のみで距離を考える
+ - n-gramで単語の距離を考える
+ - 構造的に繋がりがある単語のみで距離を考える
 
 2. Syntax Semantic Sub-word POS Dependency
 
