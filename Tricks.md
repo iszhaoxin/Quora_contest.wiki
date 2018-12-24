@@ -18,3 +18,10 @@
 ### Imbalance strategy
 
 1. Balance the geometry space: [Towards Understanding the Geometry of Knowledge Graph Embeddings](https://adi-sharma.github.io/files/acl18_kg_geometry_paper.pdf)
+
+
+### Fine－tuning
+
+1. Early stopping
+
+2. Learning rate decay
