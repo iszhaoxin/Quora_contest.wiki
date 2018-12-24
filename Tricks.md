@@ -4,10 +4,8 @@
 
 2. Syntax Semantic Sub-word POS Dependency
 
+3. 強い感情を持っている文はネガティブ
 
-4. Learn linear mapping matrix to subspace
-
-5. 強い感情を持っている文はネガティブ
 
 ### Data augmentation in NLP
 
@@ -15,10 +13,17 @@
 
 2. [PCA Whitening](http://ufldl.stanford.edu/tutorial/unsupervised/PCAWhitening)
 
+3. Dropout 
+
+4. Batch normaiization
+
+5. [Data nosing as smoothing in neural language model](https://arxiv.org/abs/1703.02573) (言語モデルでのデータ増強を紹介する論文)
+
 ### Imbalance strategy
 
 1. Balance the geometry space: [Towards Understanding the Geometry of Knowledge Graph Embeddings](https://adi-sharma.github.io/files/acl18_kg_geometry_paper.pdf)
 
+2. Learn linear mapping matrix to subspace
 
 ### Fine－tuning
 
