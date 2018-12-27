@@ -19,3 +19,5 @@
 - [Fine-grained Analysis of Sentence Embeddings Using Auxiliary Prediction Tasks](https://arxiv.org/abs/1608.04207)
 
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/abs/1703.03130)
+
+- [Probing sentence embeddings for linguistic properties](https://arxiv.org/abs/1805.01070)
