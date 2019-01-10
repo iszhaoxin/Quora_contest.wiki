@@ -43,6 +43,6 @@
   - BPTT for text classification : for large document classification
   - Bi-LSTM
 
-  - [Best activation function in nlp is swish](https://aclanthology.coli.uni-saarland.de/papers/D18-1472/d18-1472)
+4. [Best activation function in nlp is swish](https://aclanthology.coli.uni-saarland.de/papers/D18-1472/d18-1472)
 
 
